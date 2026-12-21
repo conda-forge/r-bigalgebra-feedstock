@@ -3,7 +3,7 @@
 
 package:
   name: r-bigalgebra
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3b57d4c64ce5ce1274c9296b7b199734fb931c1e3c79e003e30c138335ef9120
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
